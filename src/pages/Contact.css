@@ -1,0 +1,122 @@
+/* Contact Page Styles */
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.contact-header h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.contact-header p {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+}
+
+.info-item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.info-icon {
+    color: var(--color-accent);
+    margin-top: 4px;
+}
+
+.info-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-item p {
+    color: var(--color-text-muted);
+}
+
+.info-item .sub-text {
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+.whatsapp-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--color-bg);
+    padding: 1.5rem;
+    border-radius: var(--border-radius-md);
+    margin-top: 3rem;
+    border: 1px solid var(--color-border);
+}
+
+.whatsapp-box svg {
+    color: #25D366;
+    /* WhatsApp color */
+}
+
+.whatsapp-box h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+    font-family: var(--font-body);
+}
+
+.whatsapp-box p {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+}
+
+/* Form */
+.contact-form-container {
+    background-color: var(--color-surface);
+    padding: 3rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    outline: none;
+    background-color: transparent;
+    transition: border-color var(--transition-fast);
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--color-primary);
+}
+
+@media (max-width: 900px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-container {
+        padding: 2rem;
+    }
+
+    .whatsapp-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .whatsapp-box button {
+        margin: 1rem auto 0;
+    }
+}
